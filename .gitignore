@@ -1,0 +1,7 @@
+node_modules/
+*.zip
+snapshot.json
+builds.json
+plan.json
+plan.md
+rsi_verify.snippet.js

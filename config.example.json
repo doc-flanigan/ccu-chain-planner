@@ -1,0 +1,11 @@
+{
+  "_about": "Copy to ~/.claude/ccu-chain-planner/config.json and edit. Stays on your computer.",
+  "account": "YourRSIHandle",
+  "keepPids": [12345678, 23456789],
+  "keepNotes": { "12345678": "my main ship, never touch" },
+  "respectForceExclude": true,
+  "skipNegativeValueCcus": true,
+  "useNonGiftableCcus": true,
+  "mightSellLater": ["Perseus"],
+  "notes": "Anything else Claude should remember about how you like to plan."
+}

@@ -1,0 +1,20 @@
+{
+  "_about": "Example only (made-up pledge IDs). Copy to your run folder as builds.json and fill in real IDs from snapshot.json (pledges list).",
+  "keepPids": [10000001, 10000002],
+  "reservedCcuPids": [],
+  "allowForceExclude": false,
+  "allowNegativeValueCcus": false,
+  "storeCredit": null,
+  "builds": [
+    { "id": "P", "name": "Perseus to sell", "target": "Perseus", "basePids": [20000001, 20000002] },
+    { "id": "L", "name": "Liberator", "target": "Liberator", "baseFilter": "giftableLtiTokens" },
+    { "id": "T", "name": "Taurus to keep", "target": "Constellation Mk IV Taurus", "basePids": [30000001, 30000002] }
+  ],
+  "_fields": {
+    "basePids": "explicit pledges this build may start from (tokens or referrals)",
+    "baseFilter": "'giftableLtiTokens' = any giftable LTI standalone token not in keepPids",
+    "excludeBasePids": "pledges to drop from this build's bases",
+    "reservedCcuPids": "owned CCU pledge IDs never to use (e.g. ones in saved chains Doc is keeping)",
+    "storeCredit": "override the snapshot's credit (use the figure RSI shows)"
+  }
+}

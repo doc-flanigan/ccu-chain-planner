@@ -11,6 +11,45 @@ final click.
 Made by Doc_Flanigan. Fan-made, not affiliated with Cloud Imperium Games, Roberts Space Industries
 or ccugame.app.
 
+## Why use it instead of planning by hand
+
+- **It plans all your ships together.** If you plan one ship at a time, two chains can easily
+  count on the same CCU. The planner solves every build at once, so each owned CCU is used only
+  once, where it saves the most.
+- **It finds the cheapest answer, not just a good one.** It weighs every CCU you own, every store
+  upgrade and every warbond on sale today. It knows the difference between credit and cash, and
+  between giftable and non-giftable.
+- **It checks today's prices.** Warbonds come and go daily, and tools can show SKUs you can't
+  actually buy. Every price in your plan is checked against the live store before you spend
+  anything.
+- **It follows your rules.** It never uses CCUs on your ccugame Force Exclude list or pledges on
+  your keep list. It skips any CCU you paid more for than the value it adds. Giftable CCUs are
+  kept for resale, and non-giftable ones are used first.
+- **It keeps the apply phase straight.** This is the part people get wrong. A long run can be
+  dozens of applies across 10-per-page hangar lists, and one wrong click is permanent. The planner
+  tracks every step, finds the right item and checks each result before you move on. It was built
+  on, and tested against, a real run of 6 chains and 36 apply steps.
+
+## Safe by design
+
+**Planning is read-only.** Reading ccugame, solving the chains and checking RSI prices only look at
+your data. Nothing is bought, carted, applied or changed, so you can run plans as often as you like
+just to see the numbers.
+
+After that, every step needs your go-ahead:
+
+| Step | What Claude does | What you do |
+|---|---|---|
+| Plan | Reads data, solves, checks prices | Review the plan |
+| Cart | Adds items, **only when you say go** | Check out yourself |
+| Apply | Finds the CCU, opens the dialog, checks the numbers | Pick the pledge, type your password, click Apply |
+
+**It never:**
+- types or stores your password
+- checks out or spends money
+- melts (Exchange) or gifts anything
+- changes your ccugame Force Exclude list
+
 ## What you need
 
 | Requirement | Why | Get it |
